@@ -1,24 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" font-family="monospace">
 <rect width="720" height="720" fill="#191919"/>
 <style>.ring{transform-box:view-box;transform-origin:50% 50%;animation:pop .7s cubic-bezier(.2,.8,.3,1) both}@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-60deg)}to{opacity:1;transform:scale(1) rotate(0)}}path:hover{filter:brightness(.65)}</style>
-<path d="M360.00,6.00 A354.0,354.0 0 0 1 682.01,212.94 L430.95,327.60 A78,78 0 0 0 360.00,282.00 Z" fill="#dd5454" stroke="#fff" stroke-width="1" class="ring" data-path="/TypeScript" data-size="6 projects (18%)" data-pct="18"><title>/TypeScript
-6 projects (18%)</title></path>
-<path d="M682.01,212.94 A354.0,354.0 0 0 1 627.54,591.82 L418.95,411.08 A78,78 0 0 0 430.95,327.60 Z" fill="#ddb054" stroke="#fff" stroke-width="1" class="ring" data-path="/CSS" data-size="6 projects (18%)" data-pct="18"><title>/CSS
-6 projects (18%)</title></path>
-<path d="M627.54,591.82 A354.0,354.0 0 0 1 326.35,712.40 L352.59,437.65 A78,78 0 0 0 418.95,411.08 Z" fill="#b0dd54" stroke="#fff" stroke-width="1" class="ring" data-path="/Dockerfile" data-size="5 projects (15%)" data-pct="15"><title>/Dockerfile
-5 projects (15%)</title></path>
-<path d="M326.35,712.40 A354.0,354.0 0 0 1 53.43,537.00 L292.45,399.00 A78,78 0 0 0 352.59,437.65 Z" fill="#54dd54" stroke="#fff" stroke-width="1" class="ring" data-path="/JavaScript" data-size="5 projects (15%)" data-pct="15"><title>/JavaScript
-5 projects (15%)</title></path>
-<path d="M53.43,537.00 A354.0,354.0 0 0 1 15.98,276.54 L284.20,341.61 A78,78 0 0 0 292.45,399.00 Z" fill="#54ddb0" stroke="#fff" stroke-width="1" class="ring" data-path="/HTML" data-size="4 projects (12%)" data-pct="12"><title>/HTML
-4 projects (12%)</title></path>
-<path d="M15.98,276.54 A354.0,354.0 0 0 1 115.71,103.80 L306.17,303.55 A78,78 0 0 0 284.20,341.61 Z" fill="#54b0dd" stroke="#fff" stroke-width="1" class="ring" data-path="/Python" data-size="3 projects (9.1%)" data-pct="9.1"><title>/Python
-3 projects (9.1%)</title></path>
-<path d="M115.71,103.80 A354.0,354.0 0 0 1 228.43,31.36 L331.01,287.59 A78,78 0 0 0 306.17,303.55 Z" fill="#5454dd" stroke="#fff" stroke-width="1" class="ring" data-path="/Java" data-size="2 projects (6.1%)" data-pct="6.1"><title>/Java
-2 projects (6.1%)</title></path>
-<path d="M228.43,31.36 A354.0,354.0 0 0 1 293.01,12.40 L345.24,283.41 A78,78 0 0 0 331.01,287.59 Z" fill="#b054dd" stroke="#fff" stroke-width="1" class="ring" data-path="/QML" data-size="1 projects (3.0%)" data-pct="3.0"><title>/QML
-1 projects (3.0%)</title></path>
-<path d="M293.01,12.40 A354.0,354.0 0 0 1 360.00,6.00 L360.00,282.00 A78,78 0 0 0 345.24,283.41 Z" fill="#dd54b0" stroke="#fff" stroke-width="1" class="ring" data-path="/Shell" data-size="1 projects (3.0%)" data-pct="3.0"><title>/Shell
-1 projects (3.0%)</title></path>
+<path d="M360.00,6.00 A354.0,354.0 0 0 1 679.82,208.24 L430.47,326.56 A78,78 0 0 0 360.00,282.00 Z" fill="#dd5454" stroke="#fff" stroke-width="1" class="ring" data-path="/CSS" data-size="7 projects (18%)" data-pct="18"><title>/CSS
+7 projects (18%)</title></path>
+<path d="M679.82,208.24 A354.0,354.0 0 0 1 666.57,537.00 L427.55,399.00 A78,78 0 0 0 430.47,326.56 Z" fill="#dd9f54" stroke="#fff" stroke-width="1" class="ring" data-path="/TypeScript" data-size="6 projects (15%)" data-pct="15"><title>/TypeScript
+6 projects (15%)</title></path>
+<path d="M666.57,537.00 A354.0,354.0 0 0 1 388.49,712.85 L366.28,437.75 A78,78 0 0 0 427.55,399.00 Z" fill="#d1dd54" stroke="#fff" stroke-width="1" class="ring" data-path="/JavaScript" data-size="6 projects (15%)" data-pct="15"><title>/JavaScript
+6 projects (15%)</title></path>
+<path d="M388.49,712.85 A354.0,354.0 0 0 1 125.25,624.97 L308.28,418.38 A78,78 0 0 0 366.28,437.75 Z" fill="#86dd54" stroke="#fff" stroke-width="1" class="ring" data-path="/Dockerfile" data-size="5 projects (13%)" data-pct="13"><title>/Dockerfile
+5 projects (13%)</title></path>
+<path d="M125.25,624.97 A354.0,354.0 0 0 1 6.29,374.25 L282.06,363.14 A78,78 0 0 0 308.28,418.38 Z" fill="#54dd6d" stroke="#fff" stroke-width="1" class="ring" data-path="/HTML" data-size="5 projects (13%)" data-pct="13"><title>/HTML
+5 projects (13%)</title></path>
+<path d="M6.29,374.25 A354.0,354.0 0 0 1 40.18,208.24 L289.53,326.56 A78,78 0 0 0 282.06,363.14 Z" fill="#54ddb8" stroke="#fff" stroke-width="1" class="ring" data-path="/Python" data-size="3 projects (7.7%)" data-pct="7.7"><title>/Python
+3 projects (7.7%)</title></path>
+<path d="M40.18,208.24 A354.0,354.0 0 0 1 104.69,114.78 L303.75,305.97 A78,78 0 0 0 289.53,326.56 Z" fill="#54b8dd" stroke="#fff" stroke-width="1" class="ring" data-path="/Swift" data-size="2 projects (5.1%)" data-pct="5.1"><title>/Swift
+2 projects (5.1%)</title></path>
+<path d="M104.69,114.78 A354.0,354.0 0 0 1 195.49,46.55 L323.75,290.93 A78,78 0 0 0 303.75,305.97 Z" fill="#546ddd" stroke="#fff" stroke-width="1" class="ring" data-path="/Java" data-size="2 projects (5.1%)" data-pct="5.1"><title>/Java
+2 projects (5.1%)</title></path>
+<path d="M195.49,46.55 A354.0,354.0 0 0 1 247.90,24.22 L335.30,286.01 A78,78 0 0 0 323.75,290.93 Z" fill="#8654dd" stroke="#fff" stroke-width="1" class="ring" data-path="/Jupyter Notebook" data-size="1 projects (2.6%)" data-pct="2.6"><title>/Jupyter Notebook
+1 projects (2.6%)</title></path>
+<path d="M247.90,24.22 A354.0,354.0 0 0 1 303.21,10.58 L347.49,283.01 A78,78 0 0 0 335.30,286.01 Z" fill="#d154dd" stroke="#fff" stroke-width="1" class="ring" data-path="/QML" data-size="1 projects (2.6%)" data-pct="2.6"><title>/QML
+1 projects (2.6%)</title></path>
+<path d="M303.21,10.58 A354.0,354.0 0 0 1 360.00,6.00 L360.00,282.00 A78,78 0 0 0 347.49,283.01 Z" fill="#dd549f" stroke="#fff" stroke-width="1" class="ring" data-path="/Shell" data-size="1 projects (2.6%)" data-pct="2.6"><title>/Shell
+1 projects (2.6%)</title></path>
 <circle cx="360" cy="360" r="72" fill="#202020"/>
-<text x="360" y="352" fill="#eee" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">9</text>
+<text x="360" y="352" fill="#eee" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">13</text>
 <text x="360" y="378" fill="#aaa" font-size="11" text-anchor="middle" dominant-baseline="middle" letter-spacing="2">PROJECTS</text></svg>

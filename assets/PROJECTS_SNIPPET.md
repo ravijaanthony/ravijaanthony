@@ -1,8 +1,14 @@
+#### breast_cancer_ml
+<sub>Jupyter Notebook · 2026-02-28</sub>
+
 #### kaprukamalli
 <sub>TypeScript · CSS · Dockerfile · 2026-07-08</sub>
 
 #### LumiSign
 <sub>TypeScript · Python · CSS · 2026-08-17</sub>
+
+#### portfolio
+<sub>JavaScript · CSS · HTML · 2026-12-19</sub>
 
 #### STSBookingSystem
 <sub>Python · TypeScript · CSS · 2026-08-03</sub>
@@ -15,9 +21,3 @@
 
 #### cv_pipeline
 <sub>JavaScript · TypeScript · CSS · 2026-03-21</sub>
-
-#### asciiartclock
-<sub>QML · 2026-06-29</sub>
-
-#### Java_Concurrency
-<sub>Java · 2026-07-09</sub>
